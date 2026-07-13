@@ -30,25 +30,25 @@ A modern Flutter-based weather forecasting application that provides real-time w
 
 ### Home Screen
 
-![Home Screen](Screenshots/Home_Screen.png)
+![Home Screen](ScreenShots/Home_Screen.png)
 
 ---
 
 ### Current Weather
 
-![Current Weather](Screenshots/Current_Weather.png)
+![Current Weather](ScreenShots/Current_Weather.png)
 
 ---
 
 ### Hourly Forecast
 
-![Hourly Forecast](Screenshots/Hourly_Forecast.png)
+![Hourly Forecast](ScreenShots/Hourly_Forecast.png)
 
 ---
 
 ### 5-Day Forecast
 
-![5-Day Forecast](Screenshots/Five_Day_Forecast.png)
+![5-Day Forecast](ScreenShots/Five_Day_Forecast.png)
 
 ---
 
