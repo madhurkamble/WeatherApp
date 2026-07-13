@@ -24,7 +24,7 @@ A modern Flutter-based weather forecasting application that provides real-time w
 
 ### Splash Screen
 
-![Splash Screen](Screenshots/Splash_Screen.png)
+![Splash Screen](ScreenShots/Splash_Screen.png)
 
 ---
 
